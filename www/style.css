@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:#f3f5f9;color:#222}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 32px;background:#2b4c7e;color:#fff}
+header h1{margin:0;font-size:1.4rem}
+main{max-width:1000px;margin:24px auto;padding:0 16px}
+footer{text-align:center;color:#888;padding:24px;font-size:.85rem}
+.btn{display:inline-block;padding:8px 14px;border:0;border-radius:6px;background:#3d7be0;color:#fff;text-decoration:none;cursor:pointer;font-size:.9rem}
+.btn.verde{background:#2e9e5b}.btn.vermelho{background:#d64545}.btn.cinza{background:#777}
+.card{background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px #0002}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #0002}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #eee;font-size:.92rem}
+th{background:#e8edf5}
+td form{display:inline}
+.tag{padding:2px 8px;border-radius:10px;font-size:.78rem;color:#fff}
+.alta{background:#d64545}.media{background:#e5a100}.baixa{background:#2e9e5b}
+.pendente{background:#777}.andamento{background:#3d7be0}.concluida{background:#2e9e5b}
+.filtros{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+input,select,textarea{width:100%;padding:8px;border:1px solid #ccc;border-radius:6px;font:inherit}
+.filtros input,.filtros select{width:auto;flex:1}
+label{display:block;margin:12px 0 4px;font-weight:600}
+.msg{padding:10px 14px;border-radius:6px;margin-bottom:16px;background:#dff5e7;color:#1d6b3b}
+.erro{background:#fbe0e0;color:#8b1f1f}
+.vazio{text-align:center;color:#888;padding:24px}
